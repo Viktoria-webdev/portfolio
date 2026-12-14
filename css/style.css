@@ -599,7 +599,7 @@
     color:#ffffff;
     font-family: "Afacad", serif;
     font-weight: 600;
-    margin-bottom: 40px;
+    /* margin-bottom: 40px; */
     padding: 15px;
     text-align: center;
 }
@@ -679,7 +679,7 @@
     color: #fff;
     font-size: 20px;
     /* padding-right: 25px; */
-    text-align: left;
+    /* text-align: left; */
     max-width: 500px;
 }
 .content__link {
@@ -956,9 +956,13 @@
 
 /* ------------------------------------------ */
 .projects-landing {
+    background: url("../bc_image/fon_decor.png") no-repeat,url('../bc_image/about.svg') no-repeat;
+    background-size: cover; 
+    width: 100%;
 }
 
 .page__projects-landing {
+    padding: 0px 20px 88px;
 }
 .about_project {
 }
@@ -993,7 +997,7 @@
 .slider-img img {
     display: block;
     width: 100%;
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 3 / 2.5;
     object-fit: cover;
     object-position: top;
 }
@@ -1002,23 +1006,128 @@
 }
 .slider-content {
     max-width: 350px;
-
-
 }
 .slider-content>* {
 
     margin-bottom: 30px;
 
 }
-.content__title {
-}
-.about__text {
-}
-.content__text {
+
+.about__text-landing {
+    text-align: justify;
+    font-size: 18px;
+    line-height: 133.333333%; /* 32/24 */
+    color:#fff;
+    font-family: "Afacad", serif;
+    font-weight: 600;
 }
 .content__link {
 }
 .item--2 {
 }
 .item--3 {
+}
+
+
+
+/* ----------------------------------------------- */
+.slider {
+
+    width: 100%;
+
+    min-width: 0;
+    margin: 0 auto;
+    overflow: hidden;
+
+}
+.slider-section {
+    position: relative;
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+        border: 2px solid #fff;
+    border-radius: 14px;
+}
+.slider-container {
+    display: flex;
+    width: 100%;
+    transition: transform ease 1s;
+}
+
+.slider-item {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    row-gap: 30px;
+    display: flex;
+    padding: 20px 50px;
+}
+
+
+
+.content__link-landing svg {
+    display: block;
+    width: 56px;
+    height: 35px;
+    flex-shrink: 0;
+}
+
+.slider-prev,
+.slider-next {
+    position: absolute;
+    top: 50%;
+    z-index: 100;
+    padding: 20px;
+    border: 2px solid #4606e7;
+    border-radius: 14px;
+    background-color: #fff;
+}
+
+.slider-prev {
+    left: 0px;
+    transform: translate(-50%, -50%);
+}
+
+.slider-next {
+    right: 0px;
+    transform: translate(50%, -50%);
+}
+
+
+@media(max-width:950px){
+    .slider-content>* {
+    margin-bottom: 20px;
+    }
+    .slider-img img {
+        aspect-ratio: 1;
+    }
+    .slider-content>.content__title{
+        font-size: 20px;
+    }
+.about__text-landing {
+    font-size: 14px;
+}
+}
+@media(max-width:768px){
+    .slider-content>* {
+    margin-bottom: 15px;
+    }
+}
+@media(max-width:720px){
+    .slider-link {
+        flex-direction: column-reverse;
+        row-gap: 20px;
+    }
+    .slider-content {
+    max-width: max-content;
+}
+.slider-prev,
+.slider-next {
+
+    padding: 15px;
+}
 }

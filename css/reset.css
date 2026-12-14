@@ -27,21 +27,24 @@ h6 {
     font-weight: inherit;
     font-size: inherit;
 }
-/* Базові стилі для html і body */
+
 html,
 body {
-    min-height: 100%; /* Гарантує охоплення всього вікна браузера */
+    min-height: 100%; 
     width: 100%;
+    overflow-x: hidden; 
 }
-
+button {
+    background: transparent;
+}
 body {
     background: 
     linear-gradient(rgba(0, 12, 37, 1) 5%, rgba(72, 6, 238, 0.53) 54%, rgba(253, 8, 191, 0.52) 100%) no-repeat;
-    /* background-size: cover; */
+
     margin: 0;
     padding: 0;
-    box-sizing: border-box; /* Забезпечує правильний розрахунок розмірів */
-    overflow-x: hidden; /* Вимикає горизонтальний скрол */
+    box-sizing: border-box; 
+
 }
 .container {
     max-width: 1270px;
