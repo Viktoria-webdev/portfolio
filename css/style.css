@@ -1001,8 +1001,19 @@
     object-fit: cover;
     object-position: top;
 }
-.item--1 {
-    /* background: #4c3012; */
+.expert-imageblock{
+
+}
+.item-image {
+        width: 100%;
+    max-width: 400px;
+
+}
+.item-image img{
+        display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2.5;
+    object-fit: cover;
 }
 .slider-content {
     max-width: 350px;
@@ -1028,8 +1039,22 @@
 .item--3 {
 }
 
-
-
+.expert-keys h4{
+    font-size: 20px;
+    color: #f8f006;
+    margin-bottom: 14px;
+}
+.expert-keys ul{
+    font-size: 16px;
+    li{
+        margin-bottom: 6px;
+          padding-left: 2rem;
+  background-image: url(/icon/star-svgrepo-com.svg);
+  background-position: 0 0;
+  background-size: 1.2rem ;
+  background-repeat: no-repeat;
+    }
+}
 /* ----------------------------------------------- */
 .slider {
 
