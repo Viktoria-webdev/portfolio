@@ -216,7 +216,7 @@
     }
 
     .top__title {
-        font-size: 56px;
+        font-size: 52px;
     }
 
     .top__title span:nth-child(2) {
@@ -1416,6 +1416,9 @@
         justify-content: space-between;
         gap: 0px;
         flex-direction: column-reverse;
+    }
+    .projects-expert{
+        margin-bottom: 0;
     }
 }
 @media(max-width:842px) {
