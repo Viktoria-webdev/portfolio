@@ -27,8 +27,25 @@ function rollSlider() {
     sliderContainer.style.transform = `translateX(-${count * 100}%)`;
 }
 
+const swapContainers = document.querySelectorAll('.expert-imageblock');
 
-//  <div class="slider-section">
-//                     <div class="slider">
-//                         <div class="slider-container">
-//                             <div class="slider-item flex"></div>
+swapContainers.forEach(container => {
+    const stack = container.querySelector('.expert-image-stack');
+    const items = stack.querySelectorAll('.item-image');
+
+    items.forEach(item => {
+        item.addEventListener('mouseenter', () => {
+            if (item !== stack.firstElementChild) return;
+            if (container.classList.contains('is-shuffling')) return;
+
+            container.classList.add('is-shuffling');
+        });
+    });
+
+    stack.addEventListener('animationend', (event) => {
+        if (event.animationName !== 'shuffleFirst') return;
+
+        stack.appendChild(stack.firstElementChild);
+        container.classList.remove('is-shuffling');
+    });
+});
